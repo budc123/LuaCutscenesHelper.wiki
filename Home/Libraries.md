@@ -5,7 +5,7 @@ To use a function from a library, just use `[library].[function]()`.
 
 An example cutscene using some functions included in this mod.  
 ```lua
-      local camera = loadCelesteAsset("Assets/LuaUtils/camera")
+   local camera = loadCelesteAsset("Assets/LuaUtils/camera")
 
    function onBegin()
     disableMovement()
