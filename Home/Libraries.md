@@ -5,7 +5,7 @@ To use a function from a library, just use `[library].[function]()`.
 
 An example cutscene using some functions included in this mod.  
 ```lua
-   local camera = loadCelesteAsset("Assets/LuaUtils/camera")
+      local camera = loadCelesteAsset("Assets/LuaUtils/camera")
 
    function onBegin()
     disableMovement()
@@ -17,12 +17,12 @@ An example cutscene using some functions included in this mod.
     camera.zoomChange(150, 50, 3, 2)
     say("MY_CUTSCENE_RESPONSE")
 
-    camera.zoomChange(0, 0, 1, 2)
+    camera.zoomReturn(1)
    end
 
    function onEnd(room, wasSkipped)
     enableMovement()
-    camera.ResetZoom()
+    camera.zoomReset()
    end
 ```
 
@@ -44,5 +44,9 @@ Smoothly changes the zoom level and position while already zoomed
   - `factor (number)` How far to zoom in as a multiplier to the default zoom level.  
   - `time (number)` The time that it should take to reach the specified zoom level and position, in seconds.
 
+### `camera.zoomReturn(time)`  
+Returns the zoom to default over a set time  
+  - `time (number)` The time that it should take to return the zoom  
+
 ### `camera.zoomReset()`  
-Resets the zoom to the default level
+Snaps the zoom to the default level
