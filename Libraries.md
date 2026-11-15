@@ -1,32 +1,12 @@
-This mod provides various libraries that can be used in your cutscenes, these can range from moving the player to interacting with the level.  
+Various libraries that can be used in your cutscenes, these can range from moving the player to interacting with the level.  
 
-To include a library, you can use `local [library] = loadCelesteAsset("Assets/LuaUtils/[library]")`,  
-where [library] is the library you want to load in lowercase.  
+To include a library, you can use `local [library] = loadCelesteAsset("Assets/LuaUtils/[library]")`, where [library] is the library you want to load in lowercase.  
+For examples of how to use this mod, see [**this page**](https://github.com/budc123/LuaCutscenesHelper/wiki/Examples).  
 
-An example cutscene using some functions included in this mod.  
-```lua
-   local camera = loadCelesteAsset("Assets/LuaUtils/camera")
-
-   function onBegin()
-    disableMovement()
-    say("MY_CUTSCENE_INTO")
-
-    camera.zoomTo(100, 50, 3, 2)
-    say("MY_CUTSCENE_ZOOM")
-
-    camera.zoomChange(150, 50, 3, 2)
-    say("MY_CUTSCENE_RESPONSE")
-
-    camera.zoomReturn(1)
-   end
-
-   function onEnd(room, wasSkipped)
-    enableMovement()
-    camera.zoomReset()
-   end
-```
 
 You can find documentation for all the libraries below.  
+
+***WIP***
 
 ## Camera
 
