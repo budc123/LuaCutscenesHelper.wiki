@@ -1,6 +1,7 @@
 Welcome to the Celeste LuaCutscenesHelper wiki!  
 
 This helper mod contains various libraries, utility cutscenes, and code snippets that allow for making simpler and more elaborate cutscenes without needing C# knowledge or tons of messy coroutine calls.  
+See the examples page for how the features from this mod are used
 
 If you have any bug reports, feature requests, or general comments, please feel free open a github issue or message @budc on discord.  
 My aim is to make fancy cutscenes and effects as easy to make as possible, and i'm always open for ways to improve on that goal!  
@@ -16,6 +17,8 @@ The main part of this mod, functions that can be used in any cutscene to simplif
 
 - [**Cutscenes**](https://github.com/budc123/LuaCutscenesHelper/wiki/Cutscenes)
 Cutscenes for certain use cases.
+- [**Enums**](https://github.com/budc123/LuaCutscenesHelper/wiki/Enums)
+Celeste's enum names for reference
 - [**Snippets**](https://github.com/budc123/LuaCutscenesHelper/wiki/Snippets)
 Small snippets of code for various things.
 - [**Examples**](https://github.com/budc123/LuaCutscenesHelper/wiki/Examples)

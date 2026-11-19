@@ -1,14 +1,13 @@
 Various libraries that can be used in your cutscenes, these can range from moving the player to interacting with the level.  
 
 To include a library, you can use `local [library] = loadCelesteAsset("Assets/LuaUtils/[library]")`, where [library] is the library you want to load in lowercase.  
-For examples of how to use this mod, see [**this page**](https://github.com/budc123/LuaCutscenesHelper/wiki/Examples).  
-
 
 You can find documentation for all the libraries below.  
 
 ***WIP***
 
 ## Camera
+Functions for manipulating and zooming the camera.  
 
 ### `camera.zoomTo(screenX, screenY, factor, time)`  
 Zooms the camera smoothly to a point.  
@@ -30,3 +29,8 @@ Returns the zoom to default over a set time.
 
 ### `camera.zoomReset()`  
 Snaps the zoom to the default level.
+
+## Util
+Miscellaneous utilities for getting values.  
+
+***UNDER CONSTRUCTION***
