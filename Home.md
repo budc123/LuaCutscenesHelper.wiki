@@ -17,8 +17,6 @@ The main part of this mod, functions that can be used in any cutscene to simplif
 
 - [**Cutscenes**](https://github.com/budc123/LuaCutscenesHelper/wiki/Cutscenes)
 Cutscenes for certain use cases.
-- [**Enums**](https://github.com/budc123/LuaCutscenesHelper/wiki/Enums)
-Celeste's enum names for reference
 - [**Snippets**](https://github.com/budc123/LuaCutscenesHelper/wiki/Snippets)
 Small snippets of code for various things.
 - [**Examples**](https://github.com/budc123/LuaCutscenesHelper/wiki/Examples)
