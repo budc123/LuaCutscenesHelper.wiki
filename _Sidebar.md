@@ -1,3 +1,4 @@
+- [**Home**](https://github.com/budc123/LuaCutscenesHelper/wiki)
 - [**Libraries**](https://github.com/budc123/LuaCutscenesHelper/wiki/Libraries)
     - [**Camera**](https://github.com/budc123/LuaCutscenesHelper/wiki/Libraries#camera)
 - [**Cutscenes**](https://github.com/budc123/LuaCutscenesHelper/wiki/Cutscenes)
