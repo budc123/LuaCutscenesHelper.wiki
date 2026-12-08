@@ -23,6 +23,12 @@ Smoothly changes the zoom level and position while already zoomed.
   - `factor (number)` How far to zoom in as a multiplier to the default zoom level.  
   - `time (number)` The time that it should take to reach the specified zoom level and position, in seconds.
 
+### `camera.zoomSet(screenX, screenY, factor)`  
+Snaps the zoom to a point.
+  - `screenX (number)` The X position to zoom to in screen coordinates.  
+  - `screenY (number)` The Y position to zoom to in screen coordinates.  
+  - `factor (number)` How far to zoom in as a multiplier to the default zoom level. 
+
 ### `camera.zoomReturn(time)`  
 Returns the zoom to default over a set time.  
   - `time (number)` The time that it should take to return the zoom.  

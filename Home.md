@@ -6,6 +6,9 @@ See the examples page for how the features from this mod are used
 If you have any bug reports, feature requests, or general comments, please feel free open a github issue or message @budc on discord.  
 My aim is to make fancy cutscenes and effects as easy to make as possible, and i'm always open for ways to improve on that goal!  
 
+If your cutscene fails to run, it's highly recommended to add ``--console`` to your steam launch options to see any errors that may have occurred.  
+The functions and cutscenes in this mod will notify you of any errors when running the function or cutscene.  
+
 Handwritten documentation for everything this mod includes can be found below.
 
 ---
